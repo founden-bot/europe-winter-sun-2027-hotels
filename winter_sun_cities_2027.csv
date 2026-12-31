@@ -1,0 +1,18 @@
+slug,city,country,latitude,longitude,quiet_quarter,winter_open_or_heated_pools,total_pool_hotels,private_balcony_hotels,jan_22_24_under_150_eur,jan_22_24_open_8plus,jan_share_pct,feb_12_14_under_150_eur,feb_12_14_open_8plus,feb_share_pct,weekend_2n_2a_city_tax_eur,airport_iata,airport_taxi_min,city_map_url
+marbella,Marbella,Spain,36.508,-4.895,The Golden Mile (Milla de Oro),1,4,3,,,,,,,,AGP,42,https://boutiqo.co/cities/marbella?utm_source=github&utm_medium=open_data&utm_campaign=winter_sun_2027
+malaga,Malaga,Spain,36.7213,-4.4214,Soho & Ensanche Centro,0,2,9,61,113,54,43,112,38,,AGP,18,https://boutiqo.co/cities/malaga?utm_source=github&utm_medium=open_data&utm_campaign=winter_sun_2027
+granada,Granada,Spain,37.1773,-3.5986,Albaicín,0,0,4,87,117,74,46,112,41,,GRX,24,https://boutiqo.co/cities/granada?utm_source=github&utm_medium=open_data&utm_campaign=winter_sun_2027
+seville,Seville,Spain,37.389,-5.993,Santa Cruz,3,16,23,107,191,56,42,189,22,,SVQ,20,https://boutiqo.co/cities/seville?utm_source=github&utm_medium=open_data&utm_campaign=winter_sun_2027
+athens,Athens,Greece,37.976,23.73,Kolonaki & Lycabettus,2,7,28,428,570,75,413,579,71,6,ATH,36,https://boutiqo.co/cities/athens?utm_source=github&utm_medium=open_data&utm_campaign=winter_sun_2027
+palermo,Palermo,Italy,38.1157,13.3615,Politeama & Libertà,2,3,12,,,,,,,,PMO,35,https://boutiqo.co/cities/palermo?utm_source=github&utm_medium=open_data&utm_campaign=winter_sun_2027
+lisbon,Lisbon,Portugal,38.714,-9.14,Avenida da Liberdade & Torel,5,8,21,226,334,68,208,335,62,16,LIS,18,https://boutiqo.co/cities/lisbon?utm_source=github&utm_medium=open_data&utm_campaign=winter_sun_2027
+valencia,Valencia,Spain,39.469,-0.375,Eixample & Pla del Remei,0,4,3,69,151,46,60,154,39,,VLC,18,https://boutiqo.co/cities/valencia?utm_source=github&utm_medium=open_data&utm_campaign=winter_sun_2027
+palma-de-mallorca,Palma de Mallorca,Spain,39.569,2.65,Calatrava & Old Town,5,18,19,,,,,,,3.32,PMI,16,https://boutiqo.co/cities/palma-de-mallorca?utm_source=github&utm_medium=open_data&utm_campaign=winter_sun_2027
+sorrento,Sorrento,Italy,40.6263,14.3755,Sant'Agnello,2,22,28,,,,,,,,NAP,65,https://boutiqo.co/cities/sorrento?utm_source=github&utm_medium=open_data&utm_campaign=winter_sun_2027
+naples,Naples,Italy,40.8518,14.2681,Chiaia,0,2,21,,,,,,,20,NAP,18,https://boutiqo.co/cities/naples?utm_source=github&utm_medium=open_data&utm_campaign=winter_sun_2027
+porto,Porto,Portugal,41.148,-8.613,Cedofeita & Arts District,3,6,12,169,195,87,161,192,84,12,OPO,22,https://boutiqo.co/cities/porto?utm_source=github&utm_medium=open_data&utm_campaign=winter_sun_2027
+barcelona,Barcelona,Spain,41.388,2.172,Vila de Gràcia,3,20,26,138,432,32,23,419,5,33.6,BCN,25,https://boutiqo.co/cities/barcelona?utm_source=github&utm_medium=open_data&utm_campaign=winter_sun_2027
+rome,Rome,Italy,41.898,12.48,Campo Marzio & Popolo,1,2,25,260,660,39,126,587,21,30,FCO,40,https://boutiqo.co/cities/rome?utm_source=github&utm_medium=open_data&utm_campaign=winter_sun_2027
+dubrovnik,Dubrovnik,Croatia,42.642,18.108,Ploče,4,9,11,,,,,,,,DBV,26,https://boutiqo.co/cities/dubrovnik?utm_source=github&utm_medium=open_data&utm_campaign=winter_sun_2027
+marseille,Marseille,France,43.2965,5.3698,Endoume & Corniche,5,7,8,,,,,,,,MRS,28,https://boutiqo.co/cities/marseille?utm_source=github&utm_medium=open_data&utm_campaign=winter_sun_2027
+nice,Nice,France,43.7,7.271,Cimiez,2,4,16,112,129,87,67,127,53,12.4,NCE,18,https://boutiqo.co/cities/nice?utm_source=github&utm_medium=open_data&utm_campaign=winter_sun_2027
